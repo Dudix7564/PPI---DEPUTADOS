@@ -1,1 +1,17 @@
-<p>busca works!</p>
+<div class="container">
+  <h2>Buscar Deputado</h2>
+
+  <div class="busca-box">
+    <input type="text" [formControl]="termo" placeholder="Digite nome ou ID">
+    <button (click)="buscarDeputado()">Buscar</button>
+  </div>
+
+  <div *ngFor="let dep of resultados" class="deputado">
+    <p><strong>{{ dep.nome }}</strong></p>
+    <p><img class="foto" [src]="dep.urlFoto" alt="foto"></p>
+    <p>{{ dep.id }}</p>
+    <p>{{ dep.siglaPartido }} - {{ dep.siglaUf }}</p>
+  </div>
+
+  <button routerLink="/inicio" class="btn-voltar">Voltar</button>
+</div>

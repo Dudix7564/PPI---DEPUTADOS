@@ -1,0 +1,66 @@
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f5f9ff;
+  text-align: center;
+}
+
+.busca-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.busca-box input {
+  padding: 8px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.busca-box button {
+  padding: 8px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.busca-box button:hover {
+  background: #0056b3;
+}
+
+.deputado {
+  width: 200px;
+  margin: 0.5em;
+  box-shadow: 3px 2px 2px rgb(64, 62, 62);
+  border-radius: 0.4em;
+  background-color: rgb(215, 236, 255);
+  display: inline-block;
+  text-align: center;
+  padding: 10px;
+}
+
+.deputado img.foto {
+  height: 150px;
+  width: auto;
+  border-radius: 5px;
+}
+
+.btn-voltar {
+  margin-top: 20px;
+  background-color: #dc3545;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-voltar:hover {
+  background-color: #a71d2a;
+}
